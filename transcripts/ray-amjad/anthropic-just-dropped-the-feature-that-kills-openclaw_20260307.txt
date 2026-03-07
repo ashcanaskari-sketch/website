@@ -1,0 +1,109 @@
+# Title: Anthropic Just Dropped the Feature That Kills OpenClaw
+# Creator: ray-amjad
+# Fetched: 2026-03-07T19:47:50.551709
+# URL: https://www.youtube.com/watch?v=XVEodnI0aHA
+
+All right, so I woke up a few minutes ago because 
+it's about 10 AM here, and I checked through   the Claude Code updates, and I realized that 
+Anthropic have basically just killed OpenClaw   with this brand new feature. And that is the idea 
+of cron schedules within Claude Code. That means   that you can run prompts at a regular interval 
+and basically replicate all of OpenClaw inside   of Claude Code. Now, I did make a video about a 
+week ago where Claude Code added a remote control   feature whereby you could control Claude Code 
+from your phone, but that was kind of limiting   because it was only within the Claude app. And 
+it was not proactive, it was more passive. But   now with this cron scheduling thing, Claude Code 
+can now be more proactive for you. So let me go   through what this means. So firstly, if you go 
+to Claude Code after updating it, you notice   that there's a new slash command called /loop, and 
+that allows you to choose an interval and have a   prompt running regularly in the background for as 
+long as you want. So this means that you can now   connect your Claude Code to Discord, Telegram, or 
+basically any other messaging application pretty   easily and then get Claude Code to do stuff on 
+your computer from Telegram whilst you're away.   And that now unlocks even more workflows than 
+the remote control session of Claude Code could. Okay, now let's go for a real world example 
+of this. If you go to Telegram and then search   for BotFather, then open it up and make a 
+brand new bot. So I'm gonna call it like,   by doing /newbot, call it like Ray YouTube bot 
+or something like that. It will then gimme an   access token that I can use. So if I copy this 
+over to my computer version of Claude Code,   and then using the Skill Creator skill that I made 
+a previous video about that you can also watch,   I can then paste this inside of here from my phone 
+and then also say, can you make a skill that will   allow you to read the messages from this bot from 
+Telegram and then also reply to messages as well? Okay, so now it made the skill for us, which 
+is the Telegram message skill. And it added two   scripts, one to check Telegram and another to send 
+Telegram messages. So we can see them over here   and we can test it out by doing loop. And then 
+the lowest interval we can choose is 1 minute,   but you can do like 5 minutes or 2 minutes 
+or something. So I'm going to choose 1 minute   and then give it a prompt. So I'm going 
+to say, can you check Telegram and then   reply to any messages that the user has 
+sent to you? And then if I press enter,   it calls a brand new tool that's built into 
+Claude Code, which is a CronCreate and it has   a cron ID and it says it's recurring every 
+minute and expires after 3 days. So I can   also cancel that early as well by using this 
+command or just telling it to delete that cron. So now if I go over to Telegram and to bot and 
+say, hi, can you tell me a story? Press enter.   And then when Claude Code uses a skill 
+when it's doing the cron every minute,   it will then read that message and then act on 
+it. So you can see it says, got a new message   from Ray asking for a story. Let me reply. So 
+you can see it literally just replied to me   right over here on Telegram. But now the problem 
+is that anyone can use this bot and send messages   to it. So I want to secure the bot by telling it 
+to like only allow my user ID. So I will say, can   you update the skill to secure it to my user ID? 
+Only allow messages from me. And then press enter. And whilst we are waiting for it to check 
+the messages again, this is essentially what   OpenClaw is doing. It like frequently pulls 
+and sees if there's a new Telegram message or   whichever other service you're using, and then 
+it will run it through the conversation chat.   And you can get Claude Code to make you a skill to 
+do Discord messaging instead, or like WhatsApp or   just whatever other messaging app that you use. 
+So you can see it's now loaded in the message,   the brand new message that we sent it, and it's 
+probably going to act on my command. So you can   see it says, Ray wants to Telegram skill secure 
+to only accept messages from his user ID. Let me   check the current scripts and update them. So 
+now you can see it's adding filtering to both   scripts and adding the allowed user ID. So you 
+want to make sure to make this approach secure,   you add your user ID by getting Claude Code 
+to do it for you. And now that is done. The benefit is I can get Claude Code to do 
+pretty much anything else on my computer   via Telegram. So you can see it says, "Done. 
+Both scripts have been secured, blah, blah,   blah." So now that everything is secured, I can 
+get it to start doing things for me. So I'm going   to get it to search online for me by saying, "Can 
+you search online for Ray Amjad's Master Claude   Code class and tell me why I should buy it?" And 
+then send it. And now wait for it to check the   messages again. So you can see it's checked the 
+messages right over here. Ray is asking about   his own Master Claude class. Let me search for 
+it. So since I have the Exa MCP server installed   on my computer, you can see it's now using the 
+web search with the Exa MCP to find the class. And if you are interested, then this is the 
+most comprehensive Claude Code class that you   will find on the internet. Right now there's a 
+birthday sale going on to celebrate the 1-year   birthday of Claude Code. And I do add new 
+videos to class regularly. And over 1,500   people have taken it so far from some of the 
+world's biggest companies. I am also working   on MCP server for the class so you can connect 
+it to your Claude Code and then it will tell   you and recommend you which videos you should 
+watch first, based on your own workflows inside   of Claude Code. Anyways, there will be a coupon 
+code and link down below if you're interested. So you can see it's now replied to me 
+right over here and it tells me why the   class is so good. And now I want to like 
+take this a bit further and I want to chat   to it. So currently on the Claude remote 
+control, you can't actually use your voice   and have it reply to you with audio. So I 
+will say, can you add the ElevenLabs like   voice-to-text and Text-to-Voice thing as a brand 
+new skill. I will give you an API key for this   so that if I send you an audio recording, you 
+can then reply with audio as well. And this is   using the Apple default like Voice thing, which 
+isn't really that good. So this should be better. So whilst we're waiting, the biggest benefit here 
+is that you get every single thing that you have   inside of Claude Code with this approach. And most 
+people are leaving their computers running all the   time anyway, so you might as well have it running 
+with a Claude loop instead. You can also use it   for other things as well. So you can have it run 
+and check your emails every hour using an MCP   server and draft replies for you. And it's replied 
+to me over here. So let me just send an API key. So as I was saying, the benefit here is that 
+everything that you have inside of Claude Code,   because you're already using it on your 
+computer on a daily basis. So all these skills,   all the MCP servers and so forth, you can now 
+access them in a really nice form factor with   Telegram. But the only problem can 
+be when it asks you for permissions,   you don't actually see that. So you would 
+still have to remote control into Claude   Code as I talked about before, or you 
+can have it running in Dangerously Skip   Permissions all the time in the cloud or 
+on a separate computer instead. And many   people are already using separate computers for 
+OpenClaw, so you might as well use this instead. Hey, I can't actually hear anything when 
+I play the thing. So because this can take   a while to set up and get it working, I 
+will turn this into a skill that you can   download from the description below. Okay, 
+now you may be thinking to yourself, right,   what is the point in doing this? I can just use 
+OpenClaw instead. And I think there are two big   reasons here. Firstly, if you're using Claude 
+Code every day anyways, which I know many of   you are doing for like 8-10 hours a day, all your 
+workflows basically transfer over really nicely   to this new approach. And secondly, if you have 
+a $200 monthly Claude Code subscription, then   you're actually getting about $5,000 in compute 
+because Anthropic subsidizes really heavily. Okay, now I've fixed the issue. So if I play 
+on my phone right over here, I fixed the voice   message. The issue was that I was using Telegram 
+send audio endpoint instead of send voice and the   audio wasn't in OGG Opus format. It should play 
+properly now. Let me know if you can hear this. And yeah, it should be working completely 
+fine now. So I can have it running on my   computer 24/7. So yeah, now that you guys 
+can basically move over from OpenClaw to   Claude Code and you're saving a lot of 
+money because you basically are getting   $5,000 you can use some of the money you saved to 
+master every single feature of Claude Code through   my Claude Code Masterclass that will be linked 
+down below. The birthday sale will be ending soon,   and once it does, prices may rise because the 
+class is getting more valuable as I'm adding   more videos to it. And I do share anything that 
+I'm learning about Claude Code regularly via my   newsletter that will be linked down below. 
+And by signing up, you get access to a bunch   of free videos as well that I haven't shared 
+before on this YouTube channel. Anyways, I will   now be building a lot of workflows around this 
+feature that I will be sharing in future videos.

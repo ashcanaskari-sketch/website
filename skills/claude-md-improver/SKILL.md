@@ -1,6 +1,7 @@
 ---
 name: claude-md-improver
-description: Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, evaluates quality against templates, outputs quality report, then makes targeted updates. Also use when the user mentions "CLAUDE.md maintenance" or "project memory optimization".
+description: Audit and improve CLAUDE.md files. Use when asked to "check CLAUDE.md", "audit project instructions", "improve CLAUDE.md", "fix CLAUDE.md", or "CLAUDE.md maintenance". Scans all CLAUDE.md files, scores quality, outputs report, then applies targeted updates.
+model: sonnet
 tools: Read, Glob, Grep, Bash, Edit
 ---
 

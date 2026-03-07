@@ -30,7 +30,9 @@
       "WebFetch(domain:github.com)",
       "WebFetch(domain:raw.githubusercontent.com)",
       "Bash(test:*)",
-      "Bash(wc:*)"
+      "Bash(wc:*)",
+      "Bash(do echo:*)",
+      "Bash(python3:*)"
     ]
   },
   "hooks": {
